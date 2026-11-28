@@ -515,6 +515,10 @@ Thus, this experiment tests whether changing orbital evolution at fixed assembly
 % APPENDIX: MINIMUM MASS THRESHOLD
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+
+% --- Appendix (DF): 'Though betaDF primarily controls' paragraph (moved per your note) ---
+Though $\betadf$ primarily controls the efficiency with which a subhalo's orbit decays and can shift the normalization of the surviving subhalo population, within our semi-analytic framework, it is not itself a significant driver of the assembly bias signal. This is not surprising, since both the $\zfive$ and $\cvir$ distributions are set in the merger tree generation step and not in the subsequent orbit evolution step\footnote{Introducing a coupling between concentration, mass accretion histories, and our analytic prescription for dynamical friction would likely require iterating across both the merger tree generation and orbit evolution steps. This would introduce substantial computational overhead relative to our current pipeline and would require an empirically-derived convergence limit.}.
+
 % --- Appendix B: note on Nadler+23b / Zentner07 (addressed below) ---
 \jsm{Discuss \cite{Nadler.etal.23b} and \cite{Zentner.07} who both use minimum mass thresholds relative to the host, \cite{Zentner.07} in particular shows what happens what happens to the correlation between z50 and Nsat when the threshold decreases but they do so in a narrow range where 0.1 < Vsat/Vhost < 0.5. In our highest mass range we range from have -4 < log(msat/Mhost) < -3 and in our lowest mass range we have -3 < log(msat/Mhost) < -2.}
 
@@ -533,3 +537,6 @@ This makes sense since, if one considers the results shown in Figure \ref{fig:SH
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \citet{Xie.Gao.15}
+
+% --- Appendix (m_thresh): earlier version of the relative-threshold paragraph (first half now in Section 2.3) ---
+% \jsm{Previous studies have often defined subhalo abundance with a threshold relative to the mass or circular velocity of the host. \citet{Zentner.07}, for example, shows how the correlation between formation time and satellite abundance changes as this threshold is lowered, but only over the narrow range $0.1 < V_{\rm sat}/V_{\rm host} < 0.5$, and \citet{Nadler.etal.23b} similarly adopt thresholds relative to the host. Because we instead adopt fixed thresholds in absolute mass, our three thresholds span $-4.1 \lesssim \log(\mthresh/\Mvir) \lesssim -2.8$ in the $\mathbb{S}_{14.0}$ sample and $-2.7 \lesssim \log(\mthresh/\Mvir) \lesssim -1.4$ in the $\mathbb{S}_{12.6}$ sample. Together with the lack of a clear mass dependence in Figure \ref{fig:correlations}, this suggests that the assembly bias signals are also insensitive to the threshold relative to the host, over more than two orders of magnitude.}
