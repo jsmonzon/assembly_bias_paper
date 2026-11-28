@@ -1,6 +1,5 @@
 % obsolete.tex: text removed from main.tex, grouped by the section of the paper it relates to.
-% Within each group, versions of the same idea are placed next to each other.
-
+% Duplicate versions of the same point have been removed (earlier versions are in the git history).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % INTRODUCTION
@@ -8,45 +7,25 @@
 
 % ======== Halo assembly bias background ========
 
-Early theoretical work demonstrated that dark matter halos of fixed mass (and the galaxies they host) cluster differently depending on their formation history \citep{Zheng.etal.05, Zentner.etal.05, Wechsler.etal.06, Dalal.etal.08, Giocoli.etal.10}. This phenomenon that galaxy clustering depends on properties beyond halo mass is known as \textit{assembly bias} and poses a fundamental challenge in inferring the galaxy-halo connection \citep{Zentner.etal.14}.
-
 The standard $\Lambda$CDM cosmological model predicts that hierarchical structure formation governs galaxy evolution. In this picture, dark matter halos grow via the accretion of lower-mass progenitor halos such that their specific assembly histories play a crucial role in determining present-day galaxy properties. Early theoretical work demonstrated that dark matter halos of fixed mass (and the galaxies they host) cluster differently depending on their formation history \citep{Zheng.etal.05, Zentner.etal.05, Wechsler.etal.06, Dalal.etal.08, Giocoli.etal.10}. This phenomenon that galaxy clustering depends on properties beyond halo mass is known as \textit{assembly bias} and poses a fundamental challenge in inferring the galaxy-halo connection \citep{Zentner.etal.14}.
 
 % ======== Hierarchical assembly, merger trees, and EPS as a tool ========
-
-A key tool in the studying hierarchical mass assembly are halo merger trees, which track the buildup of progenitor subhalos over cosmic time. These trees form the backbone of semi-analytic galaxy formation models \citep{White.Frenk.91, Somerville.Primack.99, Taylor.Babul.01, Zentner.etal.05}. In practice, merger trees can either be extracted directly from $N$-body simulations or generated using Monte Carlo methods based on the extended Press–Schechter (EPS) formalism (see \citealt{Zentner.07} for a review). Even in the era of high-resolution cosmological zoom-in simulations, EPS-based methods remain a fast and flexible complement to simulation-based approaches. This is because they enable the creation of large ensembles of high-mass resolution merger trees that can span a wide range of halo masses and cosmologies, at a fraction of the computational cost required to simulate and analyze individual halos.
 
 The standard $\Lambda$CDM cosmological model predicts that dark matter halos grow via the accretion of lower-mass progenitor subhalos. The specific mass accretion history (MAH) of a host halo therefore plays a critical role in determining its present-day properties. A key tool for studying MAHs are so-called halo ``merger trees''. These merger trees form the backbone of semi-analytic galaxy formation models \citep{White.Frenk.91, Somerville.Primack.99, Taylor.Babul.01, Zentner.etal.05} and can either be extracted directly from $N$-body simulations or generated using the extended Press–Schechter (EPS) formalism (see \citealt{Zentner.07} for a review). Even in the era of high-resolution cosmological zoom-in simulations, EPS-based methods remain a viable option for studying MAHs. This is because they enable the creation of large ensembles merger trees, at a fraction of the computational cost required to simulate them \textit{without} sacrificing mass resolution. 
 
 % ======== Two-phase halo growth and concentration ========
 
-Dark matter halos of the same present-day mass exhibit significant variation in their formation times. This diversity arises from the two-phase nature of halo growth \citep{ Zhao.etal.09, Hoffman.etal.07}. At early times, the universe is denser and halos undergo rapid mergers that establish their inner density profiles (a “fast accretion” phase). At later times, growth proceeds more gradually via the accretion of material onto halo outskirts, increasing the virial radius without significantly altering the inner structure (a “slow accretion” phase). Halos that live in high density environments and tend to assemble earlier are therefore more centrally concentrated than those that live in low density environments. This means that even at fixed halo mass, early-forming (high-concentration) halos are more strongly clustered than their later-forming counterparts \citep{Gao.etal.05, Wechsler.etal.06}.
-
 The physical origin of assembly bias is closely tied to the fact that dark matter halos of the same mass exhibit significant variation in their formation times. This diversity arises from the two-phase nature of halo growth \citep{Zhao.etal.09, Hoffman.etal.07}. At early times, the universe is denser and halos undergo rapid mergers that establish their inner density profiles (a “fast accretion” phase). At later times, growth proceeds more gradually via the accretion of material onto halo outskirts, increasing the virial radius without significantly altering the inner structure (a “slow accretion” phase). Halos that live in high density environments and tend to assemble earlier are therefore more centrally concentrated than those that live in low density environments. This means that even at fixed halo mass, early-forming (high-concentration) halos are more strongly clustered than their later-forming counterparts \citep{Gao.etal.05, Wechsler.etal.06}.
 
 % ======== HOD/CLF satellite term and its dependence on assembly ========
 
-The statistics behind conventional abundance matching frameworks that model galaxy clustering like the Halo Occupation Distribution (HOD, e.g., \cite{Berlind.etal.03, Zheng.etal.05}) and the Conditional Luminosity Function (CLF, e.g., \cite{Yang.etal.03, vdBosch.etal.13}) are often decomposed into a central and satellite term. The central term describes the probability that a halo hosts a central galaxy of a certain luminosity (or stellar mass), while the satellite term describes the average number of satellite galaxies residing within that halo, or equivalently, the number of surviving subhalos above some mass threshold.
-
 The statistics behind conventional abundance matching frameworks that model galaxy clustering like the Halo Occupation Distribution (HOD, e.g., \cite{Berlind.etal.03, Zheng.etal.05}) and the Conditional Luminosity Function (CLF, e.g., \cite{Yang.etal.03, vdBosch.etal.13}) are often decomposed into a central and satellite term. The central term describes the probability that a halo hosts a central galaxy of a certain luminosity (or stellar mass), while the satellite term describes the average number of satellite galaxies residing within that halo, or equivalently, the number of surviving subhalos above some mass threshold. Several authors have shown that the specific accretion history of a halo can strongly modulate both the number of surviving subhalos and their internal structure \citep{vdBosch.etal.05a, Mao.etal.15, Jiang.vdBosch.17}. The extent to which assembly bias is captured in the abundance and spatial distribution of dark matter subhalos therefore depends sensitively on how halo assembly histories themselves are constructed.
-
-with earlier forming hosts having less substructure mass fraction in surviving subhalos and the internal structure of these subhalos \citep{vdBosch.etal.05a, Mao.etal.15, Jiang.vdBosch.17}. The extent to which assembly bias is captured in the abundance and spatial distribution of dark matter subhalos therefore depends sensitively on how halo assembly histories themselves are constructed.
 
 % ======== How the EPS formalism works (random walk) ========
 
 The EPS framework is based on the idea that dark matter halos form from the collapse of peaks in an initially linear density field, whose fluctuations are well described by Gaussian statistics. In this formalism, a halo’s mass is defined by the scale at which a smoothed density fluctuation first crosses a critical collapse threshold. By treating the variance of the density field as a time variable, and assuming a sharp $k$-space window function, the growth history of a halo is represented as a random walk, where each step corresponds to the accretion of (sub)halo progenitor. This allows for the efficient generation of merger trees using Monte Carlo techniques, such as the \cite{Parkinson.etal.08} algorithm in which progenitor masses are drawn stochastically at each timestep by sampling from a conditional mass function.
 
-The EPS formalism is based on the idea that dark matter halos form via the collapse of density peaks in an initially linear field, whose fluctuations are well described by Gaussian statistics. In this framework, a halo’s mass is defined by the scale at which a smoothed density fluctuation first crosses a critical collapse threshold. By treating the variance of the density field as a time variable, and assuming a sharp $k$-space smoothing function, the growth history of a halo is represented as a random walk, where each step corresponds to the accretion of subhalo progenitor. This allows for the efficient generation of merger trees using Monte Carlo techniques, such as the \cite{Parkinson.etal.08} algorithm.
-
-\cite{Parkinson.etal.08} algorithm in which progenitor masses are drawn stochastically by sampling from a conditional mass function.
-
-dark matter halos form via the collapse of density peaks in an initially linear field, whose fluctuations are well described by Gaussian statistics. A halo’s mass is then defined by the scale at which a smoothed density fluctuation first crosses a critical collapse threshold. Under the assumption of a sharp $k$-space smoothing function, the growth history of a halo is represented as a random walk, which allows for the efficient generation of merger trees using Monte Carlo techniques. Because each step depends only on the instantaneous halo mass (the current position in the random walk), there is no memory of large-scale density modes or tidal fields that would encode environmental information. This means that unlike $N$-body simulations that evolve a self-consistent cosmic volume, EPS-based merger trees do not inherently capture correlations between assembly history and environment \citep{Gao.etal.05, Zentner.07, Ma.etal.11, Zhang.etal.14}.
-
-\fvdb{We can/should probably shorten this; no need to explain the workings of EPS} In this formalism, dark matter halos form via the collapse of density peaks in an initially linear field, whose fluctuations are well described by Gaussian statistics. A halo’s mass is then defined by the scale at which a smoothed density fluctuation first crosses a critical collapse threshold. Under the assumption of a sharp $k$-space smoothing function, the growth history of a halo is represented as a random walk, which allows for the efficient generation of merger trees using Monte Carlo techniques. Because each step depends only on the instantaneous halo mass (the current position in the random walk), there is no memory of large-scale density modes or tidal fields that would encode environmental information. This means that unlike $N$-body simulations that evolve a self-consistent cosmic volume, EPS-based merger trees do not inherently capture correlations between assembly history and environment \citep{Gao.etal.05, Zentner.07, Ma.etal.11, Zhang.etal.14}.
-
 % ======== EPS merger trees lack environmental dependence ========
-
-However, because each step depends only on the instantaneous halo mass (the current position in the random walk), there is no memory of large-scale density modes or tidal fields that would encode environmental information. This means that two halos of identical mass will be assigned statistically equivalent assembly histories regardless of whether they reside in a dense filament, a cluster, or an isolated void. This means that unlike $N$-body simulations that evolve a self-consistent cosmic volume, EPS-based models generate assembly histories for individual, isolated halos. As a result, EPS-based merger trees do not capture correlations between halo properties, assembly history and environment \cite{Gao.etal.05, Zentner.07, Ma.etal.11, Zhang.etal.14}. 
 
 Because each step depends only on the instantaneous halo mass (the current position in the random walk) there is no memory of large-scale density modes or tidal fields that would encode environmental information. This means that a halo will be assigned the same assembly history regardless of whether it resides in a dense cluster or an isolated void. In other words, unlike $N$-body simulations that evolve a self-consistent cosmic volume, EPS-based merger trees do not inherently capture correlations between assembly history and environment \cite{Gao.etal.05, Zentner.07, Ma.etal.11, Zhang.etal.14}. That being said, EPS-based merger trees are, in statistical sense, in excellent agreement with trees extracted from $N$-body simulations \citep{Jiang.vdBosch.14, vdBosch.etal.14}.
 
@@ -57,9 +36,6 @@ Because each step depends only on the instantaneous halo mass (the current posit
 
 As shown in \citet{Giocoli.etal.08} and \citet{Jiang.vdBosch.16}, the unevolved subhalo mass function (i.e., the mass function of subhalos at accretion) is universal. What this means is that, statistically speaking, all halos assemble from the same mass building blocks; halos that assemble earlier simply accrete these building blocks earlier. And since subhalos that were accreted earlier are exposed to tidal stripping longer, their final subhalo masses are, on average, lower. This reduces both the mass fraction locked up in surviving subhalos as well as the number of subhalos above some fixed threshold mass. Furthermore, a subhalo orbiting in a more concentrated host halo experiences stronger tides, which will boost the anti-correlation between subhalo abundance and halo formation time or concentration. An important aspect of this explanation is that it does not invoke 
 
-A halo that assembles earlier accretes its subhalos earlier, which are therefore exposed to tidal stripping for a longer period. This reduces both the mass fraction locked up in surviving subhalos as well as the number of subhalos above some fixed threshold mass. Furthermore, a subhalo orbiting in a more concentrated host halo experiences stronger tides, which will boost the anti-correlation between
-subhalo abundance and halo formation time or concentration.
-
 \fvdb{We should probably point out that the unevolved SHMF is universal. which is another key ingredient for this logic} because, once accreted, subhalos are subjected to tidal stripping, tidal heating, and dynamical friction, all of which reduce their masses over time. Subhalos accreted at earlier times will have experienced a longer period of dynamical evolution and consequently be more heavily stripped by the present day. At fixed host halo mass, earlier-forming halos are therefore expected to host fewer surviving subhalos (above a given mass threshold) than their later-forming counterparts. This should manifest itself as a reduction in the abundance of the constituent satellite galaxy population. Indeed this GAB signal has been produced in a handful of hydrodynamic simulations suites \citep{Artale.etal.18, Engler.etal.21b} but it remains unconfirmed by direct observations \citep{Salcedo.etal.22, Wang.etal.22}.
 
 Merger trees only describe the ``unevolved" subhalo mass function, so semi-analytic models based on EPS typically employ simplified prescriptions for the subsequent tidal evolution of subhalo populations. Given that subhalos experience tidal stripping, dynamical friction, and potentially even complete disruption, it is expected that host halos that formed earlier should, at present-day, have fewer surviving subhalos above a fixed mass. Accurate prescriptions for subhalo evolution in EPS-based models should therefore recover correlations between host halo MAH properties and present-day subhalo abundance, even if they neglect correlations with the larger-scale environment. 
@@ -67,8 +43,6 @@ Merger trees only describe the ``unevolved" subhalo mass function, so semi-analy
 While it has been clearly shown that the subhalo mass \textit{fraction}, $\fsub$, is effectively set by host halo formation time \citep{Giocoli.etal.10, Jiang.vdBosch.17} it remains unclear to what extent the \textit{number} of surviving subhalos is set by the MAH. In this work, we use the \SatGen\ model \citep{Jiang.etal.21, Green.etal.21} to test if EPS-based approaches can reliably reproduce the correlations between host halo MAH properties and present-day subhalo abundance measured in simulations.
 
 to first order, the progenitor mass function of dark matter halos is self-similar \citep{Yang.etal.11, Jiang.vdBosch.16}.
-
-As shown in \citet{Jiang.vdBosch.16},
 
 There are a number of additional aspects that might play a role. For example, an anti-correlation between the subhalo mass fraction and formation time might arise if early-forming halos 
 
@@ -94,15 +68,11 @@ to occur later than what is found in numerical simulations \cite{vdBosch.02, Jia
 
 % ======== Milky Way-scale motivation and satellite surveys ========
 
-This is particularly relevant for the satellite populations around Milky Way (MW) - like hosts where persistent discrepancies remain between $\Lambda$CDM predictions and observations of the Local Group (LG) (see \citealt{Bullock.BoylanKolchin.17, Sales.etal.22} for reviews). Over the past two decades, the census of satellite galaxies in the LG has expanded dramatically to include increasingly faint and low-mass systems \citep{Simon.19}. Forecasts from upcoming surveys such as \textit{Vera C. Rubin Observatory} and \textit{Nancy Grace Roman Space Telescope} predict hundreds of new LG satellites over the next decade \citep{Tan.etal.2026}. In this regime, neglecting assembly bias may lead to systematic misinterpretations of both current observations and the rapidly improving data landscape.
-
 EPS-based methods are particularly relevant at the scales of Milky Way (MW)-like hosts, where persistent discrepancies remain between $\Lambda$CDM predictions and observations of the Local Group (LG) (see \citet{Bullock.BoylanKolchin.17, Sales.etal.22} for reviews). Over the past two decades, the census of satellite galaxies in the LG has expanded dramatically to include increasingly faint and low-mass systems \citep{Simon.19}. Forecasts from upcoming surveys such as \textit{Vera C. Rubin Observatory} and \textit{Nancy Grace Roman Space Telescope} predict hundreds of new LG satellites over the next decade \citep{Tan.etal.2026}. Beyond the LG, wide-field surveys such as SAGA \citep{Mao.etal.24}, ELVES \citep{Carlsten.etal.22}, and the Merian Survey \citep{Pan.etal.26} have significantly increased the sample of Milky Way–like hosts with well-characterized satellite populations. These studies reveal substantial diversity in satellite populations and have motivated a growing body of work aimed at understanding the abundance, spatial distribution and color properties of these low-mass systems \citep[e.g.][]{Wang.etal.21, Danieli.etal.23, Pan.etal.23, Kado-Fong.etal.25, Asali.etal.25}. 
 
 Beyond the LG, wide-field surveys such as SAGA \citep{Mao.etal.24}, ELVES \citep{Carlsten.etal.22}, and the Merian Survey \citep{Pan.etal.26} have significantly increased the sample of Milky Way–like hosts with well-characterized satellite populations. These studies reveal substantial diversity in satellite abundances across host galaxies and demonstrate that the MW is not an extreme outlier. Together, these datasets have motivated a growing body of work aimed at understanding the origin of this diversity in the abundance, spatial distribution and color properties of satellite galaxy populations \citep[e.g.][]{Wang.etal.21, Danieli.etal.23, Kado-Fong.etal.25}. This is particularly relevant in a regime where the effects of baryonic physics \citep{Garrison-Kimmel.etal.14, Wetzel.etal.16, Garrison-Kimmel.etal.17} and alternative dark matter models \citep{Nadler.etal.25} remain uncertain \citep{Sales.etal.22}.
 
 motivate a wide exploration of parameter space. This is because, despite substantial progress in high-resolution hydrodynamical simulations, the effects of baryonic physics on subhalo populations remain poorly constrained \citep{Garrison-Kimmel.etal.14, Wetzel.etal.16, Garrison-Kimmel.etal.17}. In fact, these baryonic effects can be partially degenerate with alternative dark matter models that similarly modify subhalo abundances \citep{Forouhar.etal.22, Nadler.etal.25}.
-
-relevant in a regime where the effects of baryonic physics \citep{Garrison-Kimmel.etal.14, Wetzel.etal.16, Garrison-Kimmel.etal.17} and alternative dark matter models \citep{Nadler.etal.25} remain uncertain \citep{Sales.etal.22}.
 
 In this regime, neglecting assembly bias may lead to systematic misinterpretations of both current observations and the rapidly improving data landscape
 
@@ -110,14 +80,7 @@ In this regime, neglecting assembly bias may lead to systematic misinterpretatio
 
 In this context of resolving the properties of low-mass subhalos and the faint satellite galaxies they host, EPS-based models serve a critical role in generating statistically significant galaxy samples \citep{Jiang.etal.21, Green.etal.21, Folsom.etal.2023, Monzon.etal.24, Dropulic.etal.25, Monzon.etal.26} despite relying on simplifying assumption that neglect correlations with the large-scale environment. Since cosmological simulations inherently encode these environmental dependencies a systematic comparison between EPS-based and simulation-based models is necessary. In this work, we use the \SatGen\ model \citep{Jiang.etal.21, Green.etal.21} to quantify if semi-analytic approaches can reliably reproduce the assembly-driven diversity of subhalo populations.
 
-In this context of resolving the properties of low-mass subhalos and the faint satellite galaxies they host, EPS-based models serve a critical role in generating statistically significant galaxy samples \citep{Jiang.etal.21, Green.etal.21, Folsom.etal.2023, Monzon.etal.24, Dropulic.etal.25, Monzon.etal.26} despite relying on simplifying assumption that neglect correlations with the large-scale environment. Since cosmological simulations inherently encode these environmental dependencies a systematic comparison between EPS-based and simulation-based models is necessary. In this work, we use the \SatGen\ model \citep{Jiang.etal.21, Green.etal.21} to quantify if semi-analytic approaches can reliably reproduce the assembly-driven diversity of subhalo populations.
-
-Accurately modeling the properties of low-mass subhalos (and the faint satellite galaxies they host), is therefore a task well suite for EPS-based models \citep{Jiang.etal.21, Green.etal.21, Folsom.etal.2023, Monzon.etal.24, Dropulic.etal.25, Monzon.etal.26}. Since cosmological simulations inherently encode these environmental dependencies a systematic comparison between EPS-based and simulation-based models is necessary. In this work, we use the \SatGen\ model \citep{Jiang.etal.21, Green.etal.21} to quantify if semi-analytic approaches can reliably reproduce the assembly-driven diversity of subhalo populations.
-
-Given that modeling the properties of low-mass subhalos (and their faint satellite galaxy counterparts), is a task well suite for EPS-based models \citep{Jiang.etal.21, Green.etal.21, Folsom.etal.2023, Monzon.etal.24, Dropulic.etal.25, Monzon.etal.26}, it is important to test if...
-
 To better understand the underlying physics of this phenomena, we investigate the correlation between halo formation time and the abundance of surviving subhalos. We compare results from two cosmological $N$-body simulations with predictions from the \SatGen\ model \citep{Jiang.etal.21}, which is built on merger trees constructed using extended Press--Schechter (EPS) formalism (see \citealt{Zentner.07} for a review). 
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % METHODS
@@ -128,15 +91,6 @@ To better understand the underlying physics of this phenomena, we investigate th
 In SatGen, subhalos have a non zero probability of being initialized with an unbound orbit (E > 0) which effectively makes them ``fly-by'' systems.
 
 % ======== Simulations, halo mass and concentration definitions ========
-
-\subsection{DMO Simulations}
-\label{sec:sims}
-
-In this study, we compare the \SatGen\ results to two different dark matter only (DMO) simulations taken from the MultiDark suite of high-resolution cosmological $N$-body simulations \citep{Klypin.etal.11, Riebe.etal.13, Klypin.etal.16, RodriguezPuebla.etal.16}. 
-
-Bolshoi-Plank (hereafter BolshoiP) and the Very Small MultiDark Plank simulation (hereafter VSMDPL). Table~\ref{tab:sims} lists some of the salient characteristics of both simulations that are described in more detail in Sections~\ref{} and~\ref{} below.
-
-
 
 Table \ref{tab:sims} details the \sout{three} \new{two} dark matter only (DMO) simulations \sout{this analysis compares} \new{used for comparison with} the \SatGen\ model to: Bolshoi-Plank (Section \ref{sec:bolshoi}) and Very Small MultiDark Plank (Section \ref{sec:vsmdpl}). An important consideration in the analysis of simulations is the robust identification and tracking of dark matter subhalos \citep{Knebe.etal.11, Onions.etal.12}. Although several newer halo-finding algorithms have been developed (e.g., \texttt{SYMFIND} \citep{Mansfield.etal.24} and \texttt{BLOODHOUND} \citep{Kong.etal.25}), we adopt \texttt{ROCKSTAR} \citep{Behroozi.etal.13a} because it provides a consistent set of publicly available catalogs for all three simulations analyzed below.
 
@@ -157,19 +111,7 @@ Just as in the \SatGen\ model, formation redshifts in the DMO simulations are me
 %
 where $\rs$ is the characteristic scale radius and $\Rvir$ is the radius enclosing a mean density of $\Delta_{\mathrm{vir}}(z)$ times the background matter density. Here, the scale radius is inferred using the empirical method developed by \cite{Klypin.etal.11, Prada.etal.12}, which determines the concentration from the ratio of the maximum circular velocity, $V_{\rm max}$, to the virial velocity, $V_{\rm vir}$, rather than explicitly fitting the density profile.
 
-\subsubsection{Bolshoi-Plank}
-\label{sec:bolshoi}
-
 The Bolshoi--Planck (hereafter BolshoiP) simulation is part of the MultiDark suite of high-resolution cosmological $N$-body simulations \citep{Klypin.etal.11, Riebe.etal.13, Klypin.etal.16, RodriguezPuebla.etal.16}. It was run using the Adaptive Refinement Tree (ART) gravity solver, with initial conditions generated at $z_{\mathrm{init}}=100$ using the Zel'dovich approximation. BolshoiP was specifically designed to model the formation and evolution of dark matter structure in a Planck-consistent $\Lambda$CDM cosmology with parameters $\Omega_{M}=0.307$, $\Omega_{B}=0.048$, $\Omega_{\Lambda}=0.693$, $\sigma_8 = 0.823$, $n_s=0.96$, and $H_0=67.8\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. The simulation has a box side length of $25 \mpch$ and a particle mass resolution of $1.5\times10^{8}\,\Msunh$ (see Table~\ref{tab:sims}). This combination provides an accurate representation of large-scale structure in agreement with current observational constraints \citep{Planck.18}.
-
-We construct samples from BolshoiP by selecting host halos within narrow mass bins centered on the discrete mass values described in Section \ref{sec:satgen}. This minimizes the impact of host halo mass-mixing, and helps ensure that variations in subhalo populations are primarily driven by assembly history. We find that a $\pm 0.1$ dex mass window provides a suitable balance between minimizing host halo mass-mixing and retaining sufficient statistics (\jsm{see Appendix for an exploration of wider mass bins}).
-
-\subsubsection{VSMDPL}
-\label{sec:vsmdpl}
-
-The Very Small MultiDark Planck (VSMDPL) simulation complements BolshoiP by providing significantly higher mass resolution over a smaller cosmological volume \citep{Klypin.etal.16, RodriguezPuebla.etal.16}. VSMDPL adopts the same Planck-consistent $\Lambda$CDM cosmology as BolshoiP but was run using an optimized version of the \texttt{GADGET-2} gravity solver. The simulation has a box side length of $160 \mpch$ and a particle mass resolution of $6.2\times10^{6}\,\Msunh$ (see Table~\ref{tab:sims}). Samples were constructed using the same bin widths of $\pm 0.1$ dex described in Section \ref{sec:bolshoi}.
-
-While the BolshoiP simulation is better suited for capturing the statistics of the more massive systems, the VSMDPL simulation more reliably resolves the dynamics and evolution of lower-mass (sub)halos. In Section \ref{sec:fid_HAB}, we leverage this to demonstrate that the HAB signals we measure in DMO simulations are stable across more than an order of magnitude in subhalo mass resolution. 
 
 % ======== Halo finders and subhalo membership ========
 
@@ -178,9 +120,6 @@ A major challenge in connecting simulations to observations is the robust identi
 Defining subhalo membership remains nontrivial because halo growth is inherently dynamical. In particular, simulations contain a substantial population of so-called `splashback'' subhalos that have previously passed through the virial region of a host halo but currently reside outside the nominal virial radius \citep{More.etal.16, Diemer.etal.17, Haggar.etal.20}. Although these objects may lie beyond $\Rvir$ for a significant fraction of their orbital histories, they often remain gravitationally associated with their hosts and retain clear signatures of environmental processing such as tidal stripping and suppressed mass growth \citep{}. Consequently, a strict radial definition based solely on instantaneous position can misclassify physically associated systems \citep{Mansfield.etal.17}.
 
 To address these issues, several halo-finding and merger-tree methodologies employ more sophisticated criteria based on phase-space structure, temporal tracking, or particle trajectories \citep[e.g.][]{Behroozi.etal.13, Elahi.etal.19, Han.etal.18}. Alternative definitions motivated by the splashback radius itself have also been proposed as a more physically motivated halo boundary \citep{More.etal.15, Diemer.Kravtsov.14, Diemer.17}. While a detailed comparison of these approaches is beyond the scope of this work, previous studies have demonstrated that inferred subhalo abundances and satellite populations can vary significantly depending on how backsplash systems and disrupted substructure are treated \citep{Wetzel.etal.14, Mansfield.etal.17, Haggar.etal.20}. These differences are particularly important for precision studies of satellite galaxy statistics and assembly bias, where small changes in subhalo selection can propagate into measurable differences in inferred galaxy--halo connections.
-
-\subsection{Halo Finders}
-\label{halo_finders}
 
 % ======== Host halo mass mixing and the isolation cut ========
 
@@ -270,7 +209,6 @@ The Symphony MW sample contains 45 host halos with present-day masses of $\Mvir 
 
 % Weighting the mean across the 222 sub-samples by the corresponding jack-knife uncertainties we measure $\rho_S(\nsub | \zfive) = 0.01$, $\rho_S(\nsub | \cvir) = -0.24 $ and $\rho_S(\nsub | \msubm) = 0.32$. Compared to the $\rho_S(\nsub | \zfive) = -0.57$, $\rho_S(\nsub | \cvir) = -0.55 $ and $\rho_S(\nsub | \msubm) = 0.60$ measured in Symphony, \SatGen\ consistently underestimates the magnitude of the correlation coefficient. This discrepancy is significant and potentially concerning given the overall agreement with the MultiDark simulations demonstrated in Section \ref{sec:res_multidark}. 
 
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % RESULTS: FIRST-ORDER COMPARISONS (Section 3.1)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -293,21 +231,6 @@ Notice that by virtue of being a smaller cosmological volume (see Table \ref{tab
 % --- Section 3.1: last sentence of the concentration paragraph (Figure 5 discussion now follows directly) ---
 We return to the concentrations in the \SatGen\ model, and to the extended tail towards low $\cvir$ seen in the simulations, in Section~\ref{sec:fid}.
 
-% --- Section 3.1: Figure 5 description sentences (duplicated the caption) ---
-Figure \ref{fig:z50_cvir} shows the PDFs of $\zfive \times \cvir$ distributions. Each panel shows a different mass sample as denoted in the upper left corner. The light shaded region marks $\cvir < 4$, below which the concentrations in the \SatGen\ model never fall (see Section \ref{sec:satgen}), and the $\rho_S(\zfive, \cvir)$ coefficients are printed in the bottom right corner. Though not a signal
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% RESULTS: ASSEMBLY BIAS SIGNALS (Section 3.2)
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-% --- Section 3.2: panel-by-panel list of Figure 4 (duplicated the caption) ---
-We now compare the measured assembly bias signals across all three models. Figure \ref{fig:correlations} shows $\rho_S(\nsub, \zfive)$ in panel A, $\rho_S(\fsub, \zfive)$ in panel B, $\rho_S(\nsub, \cvir)$ in panel C, and finally $\rho_S(\fsub, \cvir)$ in panel D all as a function of $\Mvir$.
-
-% --- Section 3.2: closing paragraph (split into results + bridge) ---
-The two channels behave very differently. In the ``formation-time channel'', the \SatGen\ model agrees with the simulations to within $|\Delta \langle \rho_S \rangle| \lesssim 0.06$ and therefore captures how the timing of a host's assembly is connected to its surviving subhalo population. In the ``concentration channel'', however, the simulations retain a strong signal of $\langle \rho_S(X, \cvir \,|\, \zfive) \rangle \approx -0.37$, while the \SatGen\ model gives only $\langle \rho_S(X, \cvir \,|\, \zfive) \rangle \approx -0.14$. In other words, at fixed formation redshift, $\cvir$ carries substantial information about subhalo abundance in the simulations but very little in the \SatGen\ model. Since the \SatGen\ model already reproduces the ``formation-time channel'' and is less discrepant with respect to $\zfive$, we focus on this missing ``concentration channel'' in Section \ref{sec:tests} with a series of tests. Since the assembly bias signals show little dependence on host halo mass (Figure \ref{fig:correlations}), we carry out the tests in this section using only hosts from a single bin: $10^{13.1} \Msunh < \Mvir < 10^{13.3} \Msunh$. For each test, we report three quantities, always in the same order: the ``concentration channel'' $\rho_S(X, \cvir \,|\, \zfive)$, which isolates the discrepancy, the total correlation $\rho_S(X, \cvir)$, and the correlation $\rho_S(\zfive, \cvir)$, which measures how closely the concentrations are tied to assembly history. For the first two, we quantify the remaining discrepancy with the gap $\Delta \rho_S$ relative to BolshoiP. \jsm{try to polish this paragraph a bit please}
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % TESTING THE CONCENTRATION CHANNEL (Section 4)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -316,11 +239,6 @@ The two channels behave very differently. In the ``formation-time channel'', the
 
 % --- Section 4: intro paragraph (replaced) ---
 In this section, we test how the ``concentration channel'' responds to two changes: assigning host concentrations with the \cite{Ludlow.etal.16} model (hereafter L16) instead of the Z09 model (Section \ref{sec:ludlow}), and measuring the concentrations in the \SatGen\ model in the presence of their substructure (Section \ref{sec:cvir_measurments}). For simplicity, these two tests were carried out on a single mass bin with a new version of the $\mathbb{S}_{13.2}$ sample. 
-
-% ======== Relaxed hosts (4.1) ========
-
-% --- Section 4.1: last sentence (restated the numbers just given) ---
-This relaxation cut therefore does not entirely resolve the discrepancy.
 
 % ======== L16 concentrations (4.2) ========
 
@@ -332,8 +250,6 @@ While we cannot self consistently incorporate the \cite{Ludlow.etal.16} prescrip
 
 % --- Section 4.2: commented-out description of the old Figure 7 ---
 \jsm{I am now thinking that figure 7 is a bit unnecessary - not only does it show $\rho$ values that are slightly inconsistent with what we wrote above at the end of Section 3.2, but I think its results can be summarized in a table. I think we should cut out the two bottom panels and leave those for the table. In this new version of the figure lets make sure to also indicate that its the 13.2 sample, lets print the scatter in $\cvir$ and not print the correlation coefficient since that will be in the table. we should also add the combined model...}
-
-% Figure \ref{fig:cvir_trends} summarizes the two tests in this section. Each column compares the relaxed BolshoiP hosts (purple) with one version of the \SatGen\ model built from the same 1517 merger trees: the fiducial model (blue), the model with L16 host concentrations (green), and the fiducial model with concentrations measured in the presence of substructure (orange, Section \ref{sec:cvir_measurments}). The top row shows the $\zfive \times \cvir$ distributions, with $\rho_S(\zfive, \cvir)$ given in the bottom right corner of every panel. The middle and bottom rows show, for $\nsub$ and $\fsub$ respectively, three rank-order correlation coefficients: the total correlation, $\rho_S(X, \cvir)$, the ``concentration channel'', $\rho_S(X, \cvir \,|\, \zfive)$, and the ``formation-time channel'', $\rho_S(X, \zfive \,|\, \cvir)$. In every slot, the \SatGen\ value is connected to the BolshoiP value by a gray line, and the corresponding number gives their difference, $\Delta \rho_S$.
 
 % --- Figure 7: caption of the old three-row figure ---
 \caption{Concentration tests in the $\mathbb{S}_{13.2}$ sample. Each column compares the relaxed BolshoiP hosts (purple) with a version of the \SatGen\ model built from the same 1517 merger trees: the fiducial Z09 concentrations (blue, left), the L16 concentrations with subhalos re-evolved in the corresponding host potential (green, middle, Section \ref{sec:ludlow}), and concentrations measured in the presence of substructure (orange, right, Section \ref{sec:cvir_measurments}). \textbf{Top Row:} the $\zfive \times \cvir$ distributions, with the $\rho_S(\zfive, \cvir)$ correlation coefficients in the bottom right corner of every panel. As in Figure \ref{fig:z50_cvir}, the light shaded region marks $\cvir < 4$. \textbf{Middle \& Bottom Rows:} the total correlation $\rho_S(X, \cvir)$, the ``concentration channel'' $\rho_S(X, \cvir \,|\, \zfive)$ and the ``formation-time channel'' $\rho_S(X, \zfive \,|\, \cvir)$ for $X = \nsub$ and $X = \fsub$, respectively. Each value of the \SatGen\ model is connected to its BolshoiP counterpart by a gray line, and the associated numbers give the difference $\Delta \rho_S = \rho_S^{\rm BolshoiP} - \rho_S^{\rm SatGen}$. \jsm{see comment about changing this figure}}
@@ -350,20 +266,13 @@ Measuring the concentration with substructure included moves the \SatGen\ model 
 This is in line with the results of \citet{Fielder.etal.20} and \citet{Mezini.etal.23} in which the shift in measured concentration is set mainly by the subhalo mass fraction rather than by the assembly history. Measuring the concentration in the presence of substructure therefore adds the correlation between subhalo abundance and concentration at fixed $\zfive$ that the fiducial model lacks. That being said, this effect does not fully account for the discrepancy. The measured concentrations are less tightly correlated with formation redshift than the analytic ones, with $\rho_S(\zfive, \cvir)$ decreasing from $0.42$ to $0.34$, which moves the \SatGen\ model further from the value of $0.59$ found in BolshoiP. Nevertheless, our test demonstrates that roughly a third of the missing correlation between subhalo abundance and concentration in the \SatGen\ model arises because its host concentrations are never measured in the presence of their own substructure. \jsm{this paragraph is also confusing - we go back and forth three times}
 
 % --- Section 4.3: combined-test paragraph (replaced) ---
-Finally, the two changes tested in this section are complementary, and can be combined by measuring the concentrations of the L16 run in the presence of substructure. For this combined model, we find $\rho_S(X, \cvir) \approx -0.37$ and $\rho_S(X, \cvir \,|\, \zfive) \approx -0.32$, compared to $-0.49$ and $-0.36$ in BolshoiP. Together, the two changes therefore recover \old{more than 80 per cent or more than four fifths} \jsm{i think referencing anything more granular than a third is unhelpful. maybe it makes sense to refer to these in terms of percentages. please update all instances of this to use \% instead of phrases like two thirds, half of, etc. In fact it might be better to refrain from using these all together and just print out the values. tell me what you think before doing any major changes.} of the missing ``concentration channel'', and about half of the missing correlation between subhalo abundance and concentration. 
-
-% --- Section 4.3: combined-test paragraph (replaced) ---
 Finally, we also tested combined \jsm{fix this sentence} measuring the concentrations of the L16 run in the presence of substructure. In this combined model, the ``concentration channel'' reaches $\rho_S(X, \cvir \,|\, \zfive) \approx -0.32$, compared to $\approx -0.36$ in BolshoiP, such that the gap shrinks to $\Delta \rho_S \approx -0.04$. The gap in the total correlation, $\rho_S(X, \cvir) \approx -0.37$, shrinks to $\Delta \rho_S \approx -0.12$. \jsm{quote it consistenyl please! the two values and then the difference. from X1 to X2 and the gap shrinks from Y1 to Y2. this should be consistent throughout!!!} However, the combined model also inherits the cost of measuring the concentration in the presence of substructure, and $\rho_S(\zfive, \cvir)$ decreases further to $\approx 0.30$, compared to $0.59$ in BolshoiP \jsm{quote it like i mentioned above, this time the gap grows...}. Measuring the concentration in the presence of substructure ties $\cvir$ to the present-day subhalo mass fraction, which varies between hosts with the same $\zfive$, and therefore adds scatter that is unrelated to the MAH. In BolshoiP, on the other hand, $\cvir$ is strongly correlated with both the assembly history and the subhalo population of the host. 
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % DISCUSSION: SEQUENTIAL ASSEMBLY (Section 5.1)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% ======== Recap of the tests (two earlier versions) ========
-
-% --- Section 5.1: recap paragraph (replaced) ---
-In Section \ref{sec:results}, we showed that the \SatGen\ model reproduces the ``formation-time channel'' found in the simulations, but underestimates the ``concentration channel'' \old{by more than a factor of two} \jsm{by this point the reader will be so over-encumbered by the variety of correlations we are referencing - we need to do a much better job of making this clear. I like referencing the formation time vs concentration channel and I think its important to keep both $\nsub$ and $\fsub$ but it does seem a bit jumbeled. do you have any ideas for how to clean up the message? I think we can do a lot of work in Section 3 to only discuss the results that are relevant to this section and not spend time talking about the other correlations}. The tests in Section \ref{sec:tests} show that both the way in which $\cvir$ is assigned and the way in which it is measured contribute to this discrepancy. Assigning host halo concentrations from the full merger tree closes \old{about a fifth of the gap} in the ``concentration channel'', measuring them in the presence of substructure closes \old{about half, and combining the two closes more than four fifths,} albeit at the expense of the correlation between $\cvir$ and $\zfive$. \jsm{this last sentence is exactly what I mean! its confusing to anyone}
+% ======== Recap of the tests (earlier version) ========
 
 % --- Section 5.1: recap paragraph (replaced) ---
 In Section \ref{sec:results}, we showed that the \SatGen\ model reproduces the ``formation-time channel'' found in the simulations, but underestimates the ``concentration channel''. The tests in Section \ref{sec:tests} show that both the way in which $\cvir$ is assigned and the way in which it is measured contribute to this discrepancy (Table \ref{tab:tests}). In the $\mathbb{S}_{13.2}$ sample, assigning host halo concentrations with L16 reduces the gap in the ``concentration channel'' from $\Delta \rho_S \approx -0.24$ to $\approx -0.19$, measuring them in the presence of substructure reduces it to $\approx -0.13$, and combining the two reduces it to $\approx -0.04$. \jsm{make sure this is consistent with the test of the text and the table} However, only the first of these changes brings $\rho_S(\zfive, \cvir)$ closer to BolshoiP, while the other two move it further away.
@@ -399,7 +308,6 @@ Instead, most of the ``concentration channel'' in the simulations appears to ref
 % --- Section 5.1: DF / m_thresh paragraph (replaced; m_thresh claim revised) ---
 The same \old{separation}  \jsm{this is vague and made me loose the thread. be explicit about what separation/distinction you are talking about} explains why changing the evolution of subhalos has little effect on the assembly bias signals. In Appendix \ref{sec:DF}, we show that increasing the strength of dynamical friction by up to a factor of five changes the normalization of the $\nsub$ and $\fsub$ distributions, but changes the mass-averaged correlation coefficients by at most 0.05, with no systematic trend with $\betadf$. In Appendix \ref{sec:threshold}, we show that varying $\mthresh$ by a factor of $\sim 20$ changes the correlation coefficients by $\lesssim 0.1$ in the simulations and by $\lesssim 0.2$ in the \SatGen\ model, without reducing the discrepancy between the two. Both tests change how subhalos evolve, or how they are counted, within a fixed host halo potential. They can therefore only affect the ``formation-time channel'', which the \SatGen\ model already reproduces. Neither can change the concentrations of the host halos, where the discrepancy resides.
 
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % DISCUSSION: LARGE-SCALE ENVIRONMENT (Section 5.2)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -417,6 +325,7 @@ halos are correlated with the strength of the tidal field in which it is embedde
 thus far not been accounted for in semi-analytical models for the substructure of dark matter halos.
 The main goal of this paper is to use one such model, \SatGen\, and to compare its detailed 
 
+Similarly, semi-analytic models draw the infall orbits of subhalos from universal distributions, whereas in simulations the infall velocities depend on the strength of the large-scale tidal field around the host \citep{Shi.etal.15}. Though not explicitly shown, we also conducted tests where we tied the initial orbital energy of subhalos to the accretion history of their host halo but found that the ``concentration channel'' stayed the same.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % DISCUSSION: INFERENCE ON MASS ASSEMBLY HISTORIES (Section 5.3)
@@ -428,10 +337,7 @@ If cosmological simulations capture the joint evolution of host halos and their 
 % --- Section 5.3: two adjacent sentences making the same point (merged) ---
 \jsm{Since the \SatGen\ model underestimates the correlations between subhalo abundance and host halo assembly history found in the MultiDark suite (Figure \ref{fig:correlations}), the ability of the \SatGen\ model to recover $\zfive$ from present-day observables is likely a conservative estimate, at least to the extent that cosmological simulations capture the joint evolution of host halos and their substructure more faithfully than our semi-analytic framework.}
 
-The results presented in \cite{Monzon.etal.26} are therefore even more encouraging because, despite its divided treatment of merger tree generation and subhalo evolution, the \SatGen\ model does produce useful connections between present-day satellite populations and halo assembly histories. Not every
-
 It is instructive to connect this result to the $\fsub$ statistic which forms the basis of half of our HAB measurements. $\fsub$ is, by construction, drawn from the same population of present-day survivors that defines $\Msat$ in \cite{Monzon.etal.26}. This means that $\fsub$, being a mass weighted statistic, is dominated by the same handful of massive surviving subhalos that dominate $\Msat$. \cite{Monzon.etal.26} discuss how correlation strengths vary depending on which part of a halo's mass assembly history is being probed. They quantify this using $z_f$, the redshift at which the main progenitor has assembled a fraction $f$ of its final present-day mass. The find that correlations with $\Msat$ peak at late fractions ($f\sim0.85$) which traces recent assembly history... \jsm{do I show this test?}
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % SUMMARY AND CONCLUSIONS (Section 6)
@@ -454,7 +360,6 @@ This is an important step for \jsm{In forthcoming work, we extent this analysis 
 whether such observables can be used to simultaneously infer
 both halo mass and halo formation time.} and \jsm{In future work, we will use the model developed here to
 examine stellar halos and satellite populations across a much wider range in host halo mass and investigate how their properties may inform characteristics of the SHMR, especially at the low-mass end.}
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % APPENDIX: DYNAMICAL FRICTION
@@ -488,36 +393,15 @@ where $M$ is the instantaneous mass of the parent halo and $\beta_{\rm DF}$ is a
 
 To investigate the impact of $\betadf$ on the HAB signal, we took the 8,000 trees described in Section $\ref{sec:DF}$ and reran our model's orbit integration step four more times, resulting in a set of five models with $\beta_{\rm DF} = [0.75, 1.5, 2.25, 3.00, 3.75]$. Because we reused the same merger trees, each host has identical $\zfive$ and $\cvir$ values across all five models. This means that changing $\betadf$ can alter the HAB signal only if its effect on the subhalo populations depends systematically on host assembly history—for example, if it preferentially modifies the subhalo populations of a subset of hosts within a given mass bin. We show the results of this test in Figure \ref{fig:DF} as a function of $\Mvir$.
 
-As before, BolshoiP is shown in purple and VSMDPL in pink. Now the \SatGen\ model is colored by the assumed value of $\betadf$ as indicated. The means, $<\nsub>$ and $<\fsub>$, are shown in Panels A and B, respectively. Similarly, the standard deviations, $\sigma(\nsub)$ and $\sigma(\fsub)$, are shown in Panels C and D, respectively. The bottom four panels show the same rank-order correlation coefficients as in Figure \ref{fig:correlations}, but this time for each of the $\betadf$ models. Specifically, we show $\rho_S(\nsub | \zfive)$ in panel E, $\rho_S(\fsub | \zfive)$ in panel F, $\rho_S(\nsub | \cvir)$ in panel G, and finally $\rho_S(\fsub | \cvir)$ in panel H. 
-
 The clear color gradients in Panels A and B show that, as expected, increasing $\betadf$ results in fewer, less massive subhalos. We can also see that, in terms of $<\nsub>$ and $<\fsub>$, our fiducial value of $\betadf$ is in good agreement with the MultiDark suite. The standard deviations $\sigma(\nsub)$ and $\sigma(\fsub)$ in Panels C and D show that our fiducial model slightly underpredicts the width of the distributions for higher values of $\Mvir$ and that increasing $\betadf$ has the opposite effect on $\sigma(\nsub)$ than it does on $\sigma(\fsub)$. This differing response is not necessarily unexpected, since $\nsub$ can be nicely approximated as a Poisson distribution \citep{Jiang.vdBosch.17}, but $\fsub$ depends not only on the number of surviving subhalos but also on their individual masses and correlations between their masses. Finally, the lack of clear color gradients in Panels E, F, G, and H shows that tuning this free parameter does not significantly impact the \SatGen\ model's HAB signal.
 
 Because dynamical friction primarily impacts the orbits of systems with high merger ratios \citep{vdBosch.99}, only a subset of the overall subhalo population is strongly affected by changes in $\betadf$. Consequently, while changing $\betadf$ could produce a substantial effect on these hosts, its impact on the entire population is diluted by the larger fraction of hosts whose subhalo populations are largely insensitive to $\betadf$. In other words, while increasing $\betadf$ systematically shifts the normalization of $\nsub$ and $\fsub$ across the entire population, it does not significantly reshape the subhalo populations of hosts as a function of their particular assembly history.
 
 Though $\betadf$ primarily controls the efficiency with which a subhalo's orbit decays and can shift the normalization of the surviving subhalo population, within our semi-analytic framework, it is not itself a significant driver of the HAB signal. This result is perhaps not unsurprising given that, in this experiment, varying $\betadf$ does not directly impact either the $\zfive$ or $\cvir$ distributions. This is because both distributions are set in the initial merger tree generation step and not in the subsequent orbit evolution step\footnote{Introducing a coupling between concentration, mass accretion histories, and our analytic prescription for dynamical friction would likely require iterating across both the merger tree generation and orbit evolution steps. This would introduce substantial computational overhead relative to our current pipeline and would require an empirically-derived convergence limit.}. Thus, this experiment tests whether changing orbital evolution at fixed assembly history can generate an additional HAB signal. The bottom four panels show that even a factor of 5 in the assumed value of $\betadf$ produces little change in the rank-order correlations between the surviving subhalo populations and either $\zfive$ or $\cvir$.
 
-% ======== Sentences removed from the appendix version ========
-
-% --- Appendix (DF): paragraph repeating the Figure caption ---
-As before, BolshoiP is shown in purple and VSMDPL in pink. Now the \SatGen\ model is colored by the assumed value of $\betadf$ as indicated. The means, $\langle \nsub \rangle$ and $\langle \fsub \rangle$, are shown in Panels A and B, respectively. Similarly, the standard deviations, $\sigma(\nsub)$ and $\sigma(\fsub)$, are shown in Panels C and D, respectively. The bottom four panels show the same rank-order correlation coefficients as in Figure \ref{fig:correlations}, but this time for each of the $\betadf$ models. Specifically, we show $\rho_S(\nsub, \zfive)$ in panel E, $\rho_S(\fsub, \zfive)$ in panel F, $\rho_S(\nsub, \cvir)$ in panel G, and finally $\rho_S(\fsub, \cvir)$ in panel H.
-
-% --- Appendix (DF): standard-deviation discussion (shortened) ---
-The standard deviations $\sigma(\nsub)$ and $\sigma(\fsub)$ in Panels C and D show that our fiducial model slightly underpredicts the width of the distributions for higher values of $\Mvir$ and that increasing $\betadf$ has the opposite effect on $\sigma(\nsub)$ than it does on $\sigma(\fsub)$. This differing response is not necessarily unexpected, since $\nsub$ can be nicely approximated as a Poisson distribution \citep{Jiang.vdBosch.17}, but $\fsub$ depends not only on the number of surviving subhalos but also on their individual masses and correlations between their masses.
-
-% --- Appendix (DF): 'perhaps not unsurprising' sentences ---
-This result is perhaps not unsurprising given that, in this experiment, varying $\betadf$ does not directly impact either the $\zfive$ or $\cvir$ distributions. This is because both distributions are set in the initial merger tree generation step and not in the subsequent orbit evolution step
-
-% --- Appendix (DF): closing sentences repeating paragraph 2 ---
-Thus, this experiment tests whether changing orbital evolution at fixed assembly history can generate an additional assembly bias signal. The bottom four panels show that even a factor of 5 in the assumed value of $\betadf$ produces little change in the rank-order correlations between the surviving subhalo populations and either $\zfive$ or $\cvir$.
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % APPENDIX: MINIMUM MASS THRESHOLD
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-
-% --- Appendix (DF): 'Though betaDF primarily controls' paragraph (moved per your note) ---
-Though $\betadf$ primarily controls the efficiency with which a subhalo's orbit decays and can shift the normalization of the surviving subhalo population, within our semi-analytic framework, it is not itself a significant driver of the assembly bias signal. This is not surprising, since both the $\zfive$ and $\cvir$ distributions are set in the merger tree generation step and not in the subsequent orbit evolution step\footnote{Introducing a coupling between concentration, mass accretion histories, and our analytic prescription for dynamical friction would likely require iterating across both the merger tree generation and orbit evolution steps. This would introduce substantial computational overhead relative to our current pipeline and would require an empirically-derived convergence limit.}.
 
 % --- Appendix B: note on Nadler+23b / Zentner07 (addressed below) ---
 \jsm{Discuss \cite{Nadler.etal.23b} and \cite{Zentner.07} who both use minimum mass thresholds relative to the host, \cite{Zentner.07} in particular shows what happens what happens to the correlation between z50 and Nsat when the threshold decreases but they do so in a narrow range where 0.1 < Vsat/Vhost < 0.5. In our highest mass range we range from have -4 < log(msat/Mhost) < -3 and in our lowest mass range we have -3 < log(msat/Mhost) < -2.}
@@ -525,21 +409,14 @@ Though $\betadf$ primarily controls the efficiency with which a subhalo's orbit 
 % --- Appendix (m_thresh): Klypin sentence (grammar) ---
 This is consistent with \cite{Klypin.etal.16} who argue that while $\gtrsim 250$ particles is required to faithfully resolve the innermost regions of these systems, but that one can estimate key properties such as subhalo mass and virial radius with fewer than $250$ particles.
 
-% --- Appendix (m_thresh): sentences repeating the Figure caption ---
-The results of this test are shown in Figure \ref{fig:massthresh} where once again, the \SatGen\ model is shown in blue, BolshoiP is shown in purple and VSMDPL in pink. Just as in Figure \ref{fig:correlations}, we show $\rho_S(\nsub, \zfive)$ in panel A, $\rho_S(\fsub, \zfive)$ in panel B, $\rho_S(\nsub, \cvir)$ in panel C, and finally $\rho_S(\fsub, \cvir)$ in panel D. Here, the different linestyles indicate which minimum mass threshold was used to measure the assembly bias signal. For clarity, we show the $\mthresh = 7.75 \times 10^{9} \Msunh$ model (50 particles in BolshoiP and 1,250 in VSMDPL) as the solid lines to indicate the ``highest'' resolution measurements. For clarity we have once again omitted the error bars but they remain qualitatively the same.
-
 % --- Appendix (m_thresh): SHMF sentence (grammar) ---
 This makes sense since, if one considers the results shown in Figure \ref{fig:SHMF}, for which $\rm{d}N / \rm{d}\log(m/M) \propto (m/M)^{-0.88}$ such that the number of subhalos is strongly weighted towards the low-mass end of the SHMF.
 
+% --- Appendix (m_thresh): earlier version of the relative-threshold paragraph (first half now in Section 2.3) ---
+% \jsm{Previous studies have often defined subhalo abundance with a threshold relative to the mass or circular velocity of the host. \citet{Zentner.07}, for example, shows how the correlation between formation time and satellite abundance changes as this threshold is lowered, but only over the narrow range $0.1 < V_{\rm sat}/V_{\rm host} < 0.5$, and \citet{Nadler.etal.23b} similarly adopt thresholds relative to the host. Because we instead adopt fixed thresholds in absolute mass, our three thresholds span $-4.1 \lesssim \log(\mthresh/\Mvir) \lesssim -2.8$ in the $\mathbb{S}_{14.0}$ sample and $-2.7 \lesssim \log(\mthresh/\Mvir) \lesssim -1.4$ in the $\mathbb{S}_{12.6}$ sample. Together with the lack of a clear mass dependence in Figure \ref{fig:correlations}, this suggests that the assembly bias signals are also insensitive to the threshold relative to the host, over more than two orders of magnitude.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % UNSORTED NOTES
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \citet{Xie.Gao.15}
-
-% --- Appendix (m_thresh): earlier version of the relative-threshold paragraph (first half now in Section 2.3) ---
-% \jsm{Previous studies have often defined subhalo abundance with a threshold relative to the mass or circular velocity of the host. \citet{Zentner.07}, for example, shows how the correlation between formation time and satellite abundance changes as this threshold is lowered, but only over the narrow range $0.1 < V_{\rm sat}/V_{\rm host} < 0.5$, and \citet{Nadler.etal.23b} similarly adopt thresholds relative to the host. Because we instead adopt fixed thresholds in absolute mass, our three thresholds span $-4.1 \lesssim \log(\mthresh/\Mvir) \lesssim -2.8$ in the $\mathbb{S}_{14.0}$ sample and $-2.7 \lesssim \log(\mthresh/\Mvir) \lesssim -1.4$ in the $\mathbb{S}_{12.6}$ sample. Together with the lack of a clear mass dependence in Figure \ref{fig:correlations}, this suggests that the assembly bias signals are also insensitive to the threshold relative to the host, over more than two orders of magnitude.}
-
-
-Similarly, semi-analytic models draw the infall orbits of subhalos from universal distributions, whereas in simulations the infall velocities depend on the strength of the large-scale tidal field around the host \citep{Shi.etal.15}. Though not explicitly shown, we also conducted tests where we tied the initial orbital energy of subhalos to the accretion history of their host halo but found that the ``concentration channel'' stayed the same.
