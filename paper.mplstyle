@@ -1,0 +1,49 @@
+# Matplotlib style for the assembly bias paper (main.tex).
+# Every figure in the paper uses this file and nothing else for fonts, so text in the
+# figures matches the paper exactly:
+#   - main.tex: openjournal class, twocolumn, 10pt, \usepackage[T1]{fontenc}, amsmath,
+#     newtxtext + newtxmath (Times text and math), dsfont
+#     (amssymb is left out: newtxmath already provides its symbols and the two clash)
+#   - openjournal.cls: \textwidth = 7.1in, \columnsep = 0.3125in
+#     -> double_textwidth = 7.1in, single_textwidth (column width) = 3.39375in
+# All text, labels, math and fractions are typeset by LaTeX (text.usetex) with the same
+# preamble as the paper, so no system font (e.g. Times New Roman) is needed.
+# Figures are included at natural size (\includegraphics with no width), so the 10pt
+# set here is 10pt on the page, the same as the body text. Do not pass fontsize= in
+# individual notebooks.
+
+text.usetex: True
+text.latex.preamble: \usepackage[T1]{fontenc}\usepackage{amsmath}\usepackage{newtxtext,newtxmath}\usepackage{dsfont}
+font.family: serif
+font.size: 10
+axes.labelsize: 10
+axes.titlesize: 10
+xtick.labelsize: 10
+ytick.labelsize: 10
+legend.fontsize: 10
+legend.title_fontsize: 10
+figure.titlesize: 10
+figure.labelsize: 10
+
+axes.facecolor: white
+axes.grid: False
+axes.linewidth: 1.5
+axes.edgecolor: black
+
+xtick.major.size: 5
+xtick.major.width: 1
+xtick.minor.size: 3
+xtick.minor.width: 1
+xtick.top: True
+xtick.bottom: True
+xtick.direction: in
+
+ytick.major.size: 5
+ytick.major.width: 1
+ytick.minor.size: 3
+ytick.minor.width: 1
+ytick.right: True
+ytick.left: True
+ytick.direction: in
+
+savefig.dpi: 300
