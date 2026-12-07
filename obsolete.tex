@@ -420,3 +420,86 @@ This makes sense since, if one considers the results shown in Figure \ref{fig:SH
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \citet{Xie.Gao.15}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% REPLACED IN THE DEC 7 PASS (Frank's comments and the Section 4 restructure)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% --- Introduction, "Second" limitation: predetermined host potential (replaced, F1) ---
+The subsequent orbital evolution of accreted subhalos is then calculated within this predetermined host halo potential. Consequently, the accretion and evolution of substructure cannot modify the host halo's concentration or density profile, and any correlation between subhalo abundance and concentration in the \SatGen\ model must arise entirely through their common dependence on the MAH.
+
+% --- Introduction, "Second" limitation: self-consistent simulations sentence (replaced, F2) ---
+This differs from $N$-body simulations, where host halos and their substructure evolve self-consistently, allowing accreted subhalos to perturb the host potential and alter its density distribution.
+
+% --- Introduction, last paragraph: first sentence (replaced, F5) ---
+Although subhalo abundance is not itself a direct observable, understanding its dependence on assembly history is an essential step toward measuring GAB in satellite populations.
+
+% --- Section 3.1: SHMF paragraph, description of the old figure (replaced, F7) ---
+Figure \ref{fig:SHMF} highlights any discrepancies between the \SatGen\ model and the MultiDark suite in the $\nsub/\fsub$ distributions we use to measure assembly bias signals. Here each panel corresponds to a different host halo mass sample as denoted in the upper right corner, and the markers show the average number of subhalos, per host, across 19 mass bins from $\msub = 7.75 \times 10^{10} \Msunh$ to $1.0\times 10^{14} \Msunh$. In the top panels, the blue shaded regions correspond to the standard deviation across host halos in the \SatGen\ model. In the bottom panels, we show the difference $\Delta \langle \nsub \rangle = \langle \nsub \rangle_{\rm sim} - \langle \nsub \rangle_{\rm SatGen}$ in each bin, so that negative values indicate an excess of subhalos in the \SatGen\ model. The SHMFs agree well above $\msub \approx 2 \times 10^{11} \Msunh$, but the \SatGen\ model produces $\sim$10\% more subhalos just above $\mthresh$ in every mass sample. This means that $\nsub$, which is dominated by the low-mass end of the SHMF, is systematically higher in the \SatGen\ model by $\sim$5--10\%, while $\fsub$, which is weighted towards the most massive subhalos, is largely in agreement.
+
+% --- Figure 3 caption for the old (per-bin counts, differences) figure (replaced, F8) ---
+\caption{A comparison of the present-day subhalo mass function (SHMF) of all three models. As before, the \SatGen\ model is shown in blue, BolshoiP in purple, and VSMDPL in pink. Each panel corresponds to a different host halo mass sample as indicated. All SHMFs have been computed with respect to the same 19 bins in subhalo mass, from our fiducial minimum mass threshold $7.75 \times 10^{10} \Msunh$ to $1.0 \times 10^{14} \Msunh$. \textbf{Top Panels:} each colored marker represents the average number of subhalos per host in that bin, while the shaded blue regions correspond to the standard deviation in $\nsub$ per bin measured in the \SatGen\ model. \textbf{Bottom Panels:} the differences $\Delta \langle \nsub \rangle = \langle \nsub \rangle_{\rm sim} - \langle \nsub \rangle_{\rm SatGen}$ for BolshoiP and VSMDPL. Negative values indicate that the \SatGen\ model predicts more subhalos than the MultiDark suite. Notice the good correspondence between all three models across the majority of mass bins.}
+
+% --- Section 3.2: "This is because" sentence (deleted, F9; Frank: a restatement, not an explanation) ---
+This is because, although the formation times, concentrations (Figure \ref{fig:scaling}) and the normalization of the SHMF (Figure \ref{fig:SHMF}) all change with $\Mvir$, the rank-order correlations measured within our narrow mass bins do not scale with these overall shifts.
+
+% --- Section 4 intro: second sentence (replaced, R1) ---
+Using a new version of the $\mathbb{S}_{13.2}$ sample (see Section \ref{sec:fid}) we test how the ``concentration channel'' responds to two changes: assigning host halo concentrations with the \citet{Ludlow.etal.16} model (hereafter L16) instead of the Z09 model (Section \ref{sec:ludlow}), and measuring the concentrations of the \SatGen\ model in the presence of their substructure (Section \ref{sec:cvir_measurments}).
+
+% --- Section 4.1: introduction of Figure 7 listing all four models (replaced, F10) ---
+Figure \ref{fig:cvir_trends} compares the $\zfive \times \cvir$ distributions of the BolshoiP hosts (purple) with the four versions of the \SatGen\ model built from the same merger trees: the fiducial Z09 model (blue), the L16 model (green), the Z09 model with concentrations measured in the presence of substructure (orange, Section \ref{sec:cvir_measurments}), and the L16 model with concentrations measured in the presence of substructure (red, Section \ref{sec:cvir_measurments}). The scatter $\sigma(\log \cvir)$ of each sample is printed in the bottom right corner of every panel. Finally, Table \ref{tab:tests} summarizes the resulting correlation coefficients from all four versions of the \SatGen\ model.
+
+% --- Figure 7 caption for the old one-row, four-panel figure (replaced, R5) ---
+\caption{Concentration tests in the $\mathbb{S}_{13.2}$ sample. Each panel compares the $\zfive \times \cvir$ distribution of the relaxed BolshoiP hosts (purple, dashed) with a version of the \SatGen\ model built from the same 1517 merger trees (solid): from left to right, the fiducial Z09 concentrations (blue), the L16 concentrations with subhalos re-evolved in the corresponding host potential (green, Section \ref{sec:ludlow}), the Z09 concentrations measured in the presence of substructure (orange, Section \ref{sec:cvir_measurments}), and the L16 concentrations measured in the presence of substructure (red). The contours mark the 1, 2 \& 3$\sigma$ confidence intervals, and the scatter $\sigma(\log \cvir)$ of each sample is given in the bottom right corner of every panel. As in Figure \ref{fig:z50_cvir}, the light shaded region marks $\cvir < 4$. The corresponding correlation coefficients are listed in Table \ref{tab:tests}.}
+
+% --- Table 2: rows before the regrouping and C15 (replaced, R5) ---
+Z09 (fiducial) & $-0.12$ & $-0.11$ & $-0.18$ & $-0.26$ & $0.42$ \\
+    L16 & $-0.19$ & $-0.15$ & $-0.25$ & $-0.31$ & $0.51$ \\
+    measured $\cvir$ & $-0.23$ & $-0.24$ & $-0.28$ & $-0.33$ & $0.34$ \\
+    L16 + measured $\cvir$ & $-0.30$ & $-0.34$ & $-0.34$ & $-0.41$ & $0.30$ \\
+    \hline
+
+% --- Table 2 caption: row description (replaced, R5) ---
+From top to bottom, the rows show the fiducial \SatGen\ model, the L16 concentrations (Section \ref{sec:ludlow}), the fiducial concentrations measured in the presence of substructure (Section \ref{sec:cvir_measurments}), the two changes combined, and the relaxed BolshoiP hosts.
+
+% --- Section 4.2 heading (replaced, F11) ---
+\subsection{\cite{Ludlow.etal.16}}
+
+% --- Section 4.2: opening sentences of the L16 subsection (replaced, F11) ---
+As discussed in Section \ref{sec:satgen}, the fiducial \SatGen\ model uses the Z09 prescription, which depends only on the main branch of the merger tree. In this section we discuss a slightly more modern prescription for deriving $\cvir$ from the full merger tree: L16.
+
+% --- Section 4.2: L16 scatter paragraph (moved into the new 4.4, R3) ---
+Comparing the first two panels of Figure \ref{fig:cvir_trends}, it is clear that although the \SatGen\ models produce the same median concentration, the L16 concentrations have less than half the scatter at fixed host halo mass of either the Z09 model or BolshoiP. The reduced scatter of the L16 concentrations is not unique to the {\SatGen} model. In combination with EPS-based merger trees calibrated in \cite{Benson.17}, \cite{Benson.etal.19} also find that the L16 prescription underpredicts the scatter in $\cvir$ at fixed halo mass. They postulate that this missing scatter arises from the lack of environmental dependence in their EPS-based merger trees. In particular, they show that applying a correction to the merger-tree assembly histories based on the local density environment can recover a substantial fraction of the missing scatter in halo concentration.
+
+% --- Section 4.2: L16 results paragraph (moved into the new 4.4, R3) ---
+The L16 model does strengthen the ``concentration channel'' from $\rho_S(X, \cvir \,|\, \zfive) \approx -0.12$ to $\approx -0.17$, compared to $\approx -0.36$ in BolshoiP. That being said, the gap only shrinks from $\Delta \rho_S \approx -0.24$ to $\approx -0.19$ (see Table \ref{tab:tests}). The total correlation strengthens from $\rho_S(X, \cvir) \approx -0.22$ to $\approx -0.28$, compared to $\approx -0.49$ in BolshoiP, and its gap shrinks from $\Delta \rho_S \approx -0.27$ to $\approx -0.21$. The clearest improvement is in the correlation between formation redshift and concentration, which strengthens from $\rho_S(\zfive, \cvir) \approx 0.42$ to $\approx 0.51$, compared to $\approx 0.59$ in BolshoiP, such that its gap shrinks from $\Delta \rho_S \approx 0.17$ to $\approx 0.08$. Assigning concentrations from the full merger tree therefore strengthens the connection between $\cvir$ and $\zfive$, but recovers little of the ``concentration channel''. This modest improvement does not arise because subhalos evolve differently in the L16 host potential, since correlating the subhalo populations of the fiducial run with the L16 concentrations of the same merger trees yields an almost identical ``concentration channel'' (see also Section \ref{sec:sequential}). The L16 concentration is instead a better summary of the assembly history of each merger tree. In both the Z09 and L16 prescriptions, $\cvir$ is determined solely by the merger tree, meaning that the surviving subhalos do not contribute to the host's concentration. In the simulations, by contrast, $\cvir$ is measured directly from the host's particle distribution, which includes its substructure. We investigate the impact of this difference next.
+
+% --- Section 4.3: "absent from our fiducial model" sentence (replaced, R1) ---
+This effect is absent from our fiducial \SatGen\ model, in which the host concentration is assigned analytically from the MAH (Z09) and the host density profile is a smooth analytic profile that never includes its subhalos.
+
+% --- Section 4.3: method opening sentence (replaced, R1) ---
+we re-measure the concentration of each host of the \SatGen\ model in the $\mathbb{S}_{13.2}$ sample in the same way as in the simulations.
+
+% --- Figure 6 caption: last sentence (deleted, Fig. 7 no longer uses orange) ---
+Colors and labels are the same as in Figure \ref{fig:cvir_trends}.
+
+% --- Section 4.3: results paragraph (replaced by the new 4.4, R3/R4) ---
+The third panel of Figure \ref{fig:cvir_trends} and Table \ref{tab:tests} show the effect of this change on the same 1517 hosts. Because the measured concentrations now respond to the substructure of each host, the ``concentration channel'' strengthens from $\rho_S(X, \cvir \,|\, \zfive) \approx -0.12$ to $\approx -0.23$, compared to $\approx -0.36$ in BolshoiP, and the gap shrinks from $\Delta \rho_S \approx -0.24$ to $\approx -0.13$. This is the largest improvement produced by any single change we tested, and is somewhat unsurprising given that the shift in measured concentration is set mainly by the subhalo mass fraction rather than by the assembly history \citep{Fielder.etal.20, Mezini.etal.23}. The total correlation strengthens accordingly, from $\rho_S(X, \cvir) \approx -0.22$ to $\approx -0.31$, and its gap shrinks from $\Delta \rho_S \approx -0.27$ to $\approx -0.18$. This improvement, however, does come at a cost. Because the measured concentrations now depend on the present-day subhalo population, they are less tightly correlated with formation redshift, which weakens from $\rho_S(\zfive, \cvir) \approx 0.42$ to $\approx 0.34$, compared to $\approx 0.59$ in BolshoiP, such that its gap grows from $\Delta \rho_S \approx 0.17$ to $\approx 0.25$.
+
+% --- Section 4.3: results paragraph (replaced by the new 4.4, R3/R4) ---
+Finally, we combine the two changes by measuring the concentrations of the L16 run in the presence of substructure (right panel of Figure \ref{fig:cvir_trends}). In this combined model, the ``concentration channel'' strengthens from $\rho_S(X, \cvir \,|\, \zfive) \approx -0.12$ in the fiducial model to $\approx -0.32$, compared to $\approx -0.36$ in BolshoiP, such that the gap shrinks from $\Delta \rho_S \approx -0.24$ to $\approx -0.04$. The total correlation strengthens from $\rho_S(X, \cvir) \approx -0.22$ to $\approx -0.37$, compared to $\approx -0.49$ in BolshoiP, and its gap shrinks from $\Delta \rho_S \approx -0.27$ to $\approx -0.12$. However, the combined model also inherits the cost of measuring the concentration in the presence of substructure. The correlation between formation redshift and concentration weakens from $\rho_S(\zfive, \cvir) \approx 0.42$ to $\approx 0.30$, compared to $\approx 0.59$ in BolshoiP, such that its gap grows from $\Delta \rho_S \approx 0.17$ to $\approx 0.29$.
+
+% --- Section 4.3: results paragraph (replaced by the new 4.4, R3/R4) ---
+None of the versions of the \SatGen\ model tested here simultaneously reproduce the ``concentration channel'', the total correlation and $\rho_S(\zfive, \cvir)$ of BolshoiP (Table \ref{tab:tests}). The L16 model strengthens the link between $\cvir$ and assembly history, measuring $\cvir$ in the presence of substructure strengthens the link between $\cvir$ and subhalo abundance, and combining the two gains the latter at the expense of the former. This suggests that in the simulations, the assembly history and surviving substructure of a host shape its concentration jointly, rather than through two independent effects that can be added one at a time. We return to this point in Section \ref{sec:sequential}.
+
+% --- Section 5.1: recap paragraph (replaced, R6) ---
+In Section \ref{sec:results}, we showed that the \SatGen\ model reproduces the ``formation-redshift channel'' found in the MultiDark suite, but underestimates the ``concentration channel''. This motivated the three tests in Section \ref{sec:tests} that show the way in which $\cvir$ is assigned and the way in which it is measured contribute to this discrepancy (Table \ref{tab:tests}). However, only the L16 model shrinks the gap in $\rho_S(\zfive, \cvir)$, from $\Delta \rho_S \approx 0.17$ to $\approx 0.08$, while the other two models grow it to $\approx 0.25$ and $\approx 0.29$, respectively.
+
+% --- Section 5.1: "concentrations are fixed" sentence (replaced, F1) ---
+The host halo concentrations are fixed by the merger tree before any subhalos are evolved, such that the subhalo population of a host can never alter its concentration.
+
+% --- Section 5.1: "roughly doubles" clause (replaced, R6) ---
+Measuring the concentrations of the \SatGen\ model in the presence of substructure roughly doubles its ``concentration channel'' (Section \ref{sec:cvir_measurments}), which shows
+
+% --- Conclusions: item 3 (replaced, R6) ---
+In the $\mathbb{S}_{13.2}$ sample, assigning host halo concentrations with L16 shrinks the gap in $\rho_S(\zfive, \cvir)$ from $\Delta \rho_S \approx 0.17$ to $\approx 0.08$, but does not entirely close the gap in the ``concentration channel''. Measuring the concentrations in the presence of substructure shrinks the gap to $\approx -0.13$, and combining both changes shrinks it to $\approx -0.04$, while the gap in $\rho_S(\zfive, \cvir)$ grows to $\approx 0.29$.
